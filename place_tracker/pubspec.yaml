@@ -20,8 +20,16 @@ dev_dependencies:
     path: ../analysis_defaults
   flutter_test:
     sdk: flutter
+  flutter_launcher_icons: ^0.14.4
+flutter_icons:
+  android: true
+  ios: false
+  image_path: "assets/icon.png"
+  remove_alpha_ios: true
 flutter:
   assets:
     - assets/
 
   uses-material-design: true
+
+  
